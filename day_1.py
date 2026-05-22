@@ -81,8 +81,21 @@
 
 
 # basic to check vowels and consonants
+# import sys
+# ch=str(sys.stdin.readline().strip())
+# if ch in 'aeiouAEIOU':  #use in to check if the character is in the string of vowels
+#     print("Vowel")
+# else:    print("Consonant")
+
+#   first problem 
+# *
+# * *
+# * * *
+# * * * *
+# * * * * *
+
 import sys
-ch=str(sys.stdin.readline().strip())
-if ch in 'aeiouAEIOU':  #use in to check if the character is in the string of vowels
-    print("Vowel")
-else:    print("Consonant")
+n = int(sys.stdin.readline())
+
+for i in range(1, n + 1):
+    print("* " * i)  # print the star pattern with a space after each star
